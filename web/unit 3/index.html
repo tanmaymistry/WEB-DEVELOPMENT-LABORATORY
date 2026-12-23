@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Student Information Card</title>
+</head>
+<body>
+
+    <main class="page-wrapper">
+        <article class="student-card" id="studentCard">
+            
+            <!-- Student Photograph Section -->
+            <div class="photo-section">
+                <img 
+                    id="studentPhoto" 
+                    src="https://api.dicebear.com/7.x/avataaars/svg?seed=Tanmay&backgroundColor=b6e3f4" 
+                    alt="Student Photograph" 
+                    class="student-photo"
+                >
+                <span class="status-badge">Active</span>
+            </div>
+
+            <!-- Student Name & Course Details Section -->
+            <div class="info-section">
+                <div class="card-header">
+                    <h1 id="studentName">Tanmay Mistry</h1>
+                    <p class="university-name" id="universityName">Rungta International Skills University</p>
+                </div>
+
+                <div class="course-grid">
+                    <div class="detail-item">
+                        <span class="detail-label">Course</span>
+                        <span class="detail-value" id="studentCourse">B.Tech (CSE)</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Semester</span>
+                        <span class="detail-value" id="studentSemester">1st Semester</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Enrollment ID</span>
+                        <span class="detail-value" id="studentId">RU-26-00525</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Batch</span>
+                        <span class="detail-value" id="studentBatch">2026 – 2030</span>
+                    </div>
+                </div>
+
+                <div class="card-actions">
+                    <button type="button" id="nextStudentBtn" class="btn-primary">Next Student</button>
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Tanmay Mistry - B.Tech student, Python developer, and freelance Excel data analyst.">
+    <meta name="theme-color" content="#0f172a">
+    <title>Tanmay Mistry | Personal Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="navbar">
+            <a href="#about" class="brand-logo" id="navName">Tanmay Mistry</a>
+
+            <div class="nav-controls">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Toggle dark mode"
+                    aria-pressed="false"
+                >
+                    <span class="theme-toggle-text" id="themeToggleText">Dark Mode</span>
+                </button>
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primaryNav"
+                >
+                    <span class="menu-bar" aria-hidden="true"></span>
+                    <span class="menu-bar" aria-hidden="true"></span>
+                    <span class="menu-bar" aria-hidden="true"></span>
+                </button>
+            </div>
+
+            <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="container" aria-busy="true">
+
+        <noscript>
+            <div class="card notice" role="alert">
+                <p>JavaScript is disabled in your browser. Basic portfolio information is shown below, and enabling JavaScript loads the full profile data and interactive contact form.</p>
+            </div>
+        </noscript>
+
+        <!-- About Me / Hero Section -->
+        <section id="about" class="card section hero-card" aria-labelledby="about-heading">
+            <div class="hero-layout">
+                <img
+                    src="assets/avatar.svg"
+                    alt="Monogram avatar with initials TM for Tanmay Mistry"
+                    class="hero-avatar"
+                    width="128"
+                    height="128"
+                >
+                <div class="hero-content">
+                    <p class="eyebrow">Portfolio</p>
+                    <h1 id="about-heading">Tanmay Mistry</h1>
+                    <p class="subtitle" id="heroRole">B.Tech Student &amp; Freelance Data Analyst</p>
+                    <p class="location" id="heroLocation">Bhilai, Chhattisgarh, India</p>
+                    <p class="about-text" id="aboutDescription">
+                        I am a first-year B.Tech undergraduate at Rungta International Skills University in Bhilai and a freelance data analyst. I specialize in turning raw spreadsheets into clean, actionable Excel dashboards and building backend web applications using Python and Flask.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#skills" class="btn btn-primary">Explore Skills</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="card section" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <div id="educationList" class="timeline" aria-live="polite">
+                <p class="loading-text">Loading education details...</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="card section" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills &amp; Projects</h2>
+            <div id="skillsGrid" class="skills-grid" aria-live="polite">
+                <p class="loading-text">Loading skills and projects...</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="card section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <p class="section-intro">Have a data analysis project or want to collaborate on web development? Reach out directly or send a message below.</p>
+
+            <div class="contact-links" id="contactLinks">
+                <a href="mailto:tanmay.mistry@example.com">Email: tanmay.mistry@example.com</a>
+                <a href="https://github.com/tanmaymistry" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="senderName">Your Name <span class="required-mark" aria-hidden="true">*</span></label>
+                    <input
+                        type="text"
+                        id="senderName"
+                        name="senderName"
+                        autocomplete="name"
+                        required
+                        aria-required="true"
+                        aria-describedby="senderNameError"
+                        placeholder="Enter your name"
+                    >
+                    <span id="senderNameError" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="senderEmail">Your Email <span class="required-mark" aria-hidden="true">*</span></label>
+                    <input
+                        type="email"
+                        id="senderEmail"
+                        name="senderEmail"
+                        autocomplete="email"
+                        required
+                        aria-required="true"
+                        aria-describedby="senderEmailError"
+                        placeholder="you@example.com"
+                    >
+                    <span id="senderEmailError" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="senderMessage">Message <span class="required-mark" aria-hidden="true">*</span></label>
+                    <textarea
+                        id="senderMessage"
+                        name="senderMessage"
+                        rows="4"
+                        required
+                        aria-required="true"
+                        aria-describedby="senderMessageError"
+                        placeholder="Write your message..."
+                    ></textarea>
+                    <span id="senderMessageError" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                <p id="formFeedback" role="status" aria-live="polite" class="feedback-msg"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; <span id="currentYear">2026</span> <span id="footerName">Tanmay Mistry</span>. Built with HTML, CSS, JavaScript &amp; JSON.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

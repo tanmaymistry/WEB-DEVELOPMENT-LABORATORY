@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+    <!-- Link to External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Event Header and Description -->
+        <h1>TechNova 2026 – Annual College Tech & Cultural Fest</h1>
+        <p class="description">
+            Join us for a day of coding challenges, robotics exhibitions, and live performances. 
+            Fill out the form below to register your participation.
+        </p>
+
+        <!-- Registration Form -->
+        <form action="#" method="post">
+
+            <!-- Participant Name -->
+            <div class="form-group">
+                <label for="fullname">Participant Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@college.edu" required>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+            </div>
+
+            <!-- Date of Birth -->
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <!-- Event Category Selection (Dropdown) -->
+            <div class="form-group">
+                <label for="category">Select Event Category:</label>
+                <select id="category" name="category" required>
+                    <option value="">-- Choose an Event --</option>
+                    <option value="hackathon">24-Hour Hackathon</option>
+                    <option value="coding">Competitive Coding</option>
+                    <option value="robotics">Robotics Challenge</option>
+                    <option value="cultural">Cultural Showcase</option>
+                </select>
+            </div>
+
+            <!-- Terms and Conditions Checkbox -->
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the event terms and conditions.</label>
+            </div>
+
+            <!-- Submit and Reset Buttons -->
+            <div class="button-group">
+                <input type="submit" value="Register" class="btn btn-submit">
+                <input type="reset" value="Reset" class="btn btn-reset">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

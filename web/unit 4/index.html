@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="calculator-card">
+        <h1>Simple Calculator</h1>
+        <p class="subtitle">Enter two numbers and select an operation</p>
+
+        <!-- Input Fields -->
+        <div class="input-group">
+            <label for="num1">First Number</label>
+            <input type="number" id="num1" placeholder="Enter first number" step="any">
+        </div>
+
+        <div class="input-group">
+            <label for="num2">Second Number</label>
+            <input type="number" id="num2" placeholder="Enter second number" step="any">
+        </div>
+
+        <!-- Operation Buttons -->
+        <div class="button-grid">
+            <button type="button" id="addBtn" class="btn btn-op">Add (+)</button>
+            <button type="button" id="subBtn" class="btn btn-op">Subtract (−)</button>
+            <button type="button" id="mulBtn" class="btn btn-op">Multiply (×)</button>
+            <button type="button" id="divBtn" class="btn btn-op">Divide (÷)</button>
+        </div>
+
+        <!-- Result Display -->
+        <div class="result-box" id="resultBox">
+            <span class="result-label">Result:</span>
+            <p id="resultText">—</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "profile": {
+    "name": "Tanmay Mistry",
+    "role": "B.Tech Student & Freelance Data Analyst",
+    "location": "Bhilai, Chhattisgarh, India",
+    "about": "I am a first-year B.Tech undergraduate at Rungta International Skills University in Bhilai and a freelance data analyst. I specialize in turning raw spreadsheets into clean, actionable Excel dashboards and building backend web applications using Python and Flask.",
+    "email": "tanmay.mistry@example.com",
+    "github": "https://github.com/tanmaymistry"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Technology (B.Tech)",
+      "institution": "Rungta International Skills University, Bhilai",
+      "year": "2026 – Present",
+      "details": "Coursework in Python & Flask Programming, Digital Electronics, Linear Algebra, and Environmental Studies."
+    },
+    {
+      "degree": "Higher Secondary Certificate (Class XII – Science)",
+      "institution": "Senior Secondary School",
+      "year": "2026",
+      "details": "Focused on Physics, Chemistry, and Mathematics."
+    },
+    {
+      "degree": "Secondary School Certificate (Class X)",
+      "institution": "High School",
+      "year": "2024",
+      "details": "Completed foundational secondary education."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming & Web",
+      "items": [
+        "Python",
+        "Flask",
+        "HTML5",
+        "CSS3",
+        "JavaScript (ES6+)",
+        "JSON",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "category": "Data Analysis",
+      "items": [
+        "Microsoft Excel",
+        "Data Cleaning",
+        "Dashboard Design",
+        "CSV Data Processing"
+      ]
+    },
+    {
+      "category": "Highlighted Projects",
+      "items": [
+        "Employee Leave Management System (Flask + CSV)",
+        "Interactive Web Apps"
+      ]
+    }
+  ]
+}
